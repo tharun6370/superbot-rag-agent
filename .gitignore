@@ -16,3 +16,6 @@ api_key.txt
 
 # Ignore your private PDF notes (Optional, keep if you want it in the repo)
 # notes.pdf
+
+# Netlify local state
+.netlify
