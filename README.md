@@ -3,9 +3,7 @@
 A document-first AI assistant built around the repository's Python / LangGraph implementation. This repository also includes a lightweight static browser demo.
 
 ## Live demo
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tharun6370/superbot-rag-agent)
-
-Connect GitHub, then set the Netlify publish directory to `demo` (no build command). Netlify generates the live URL after the first successful deploy.
+[![View the GitHub Pages demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563eb?style=for-the-badge)](https://tharun6370.github.io/superbot-rag-agent/)
 
 ## Browser demo
 - Open `demo/index.html` locally or deploy the `demo/` folder.
